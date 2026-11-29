@@ -86,6 +86,9 @@ polaroid-scrapbook/
 
    ```bash
    git clone <your-repository-url>
+   ```
+
+   ```bash
    cd polaroid-scrapbook
    ```
 
